@@ -1,5 +1,8 @@
 # Canducci.SelectList
 
+[![NuGet version](https://img.shields.io/nuget/v/Canducci.SelectList)](https://www.nuget.org/packages/Canducci.SelectList)
+[![NuGet downloads](https://img.shields.io/nuget/dt/Canducci.SelectList)](https://www.nuget.org/packages/Canducci.SelectList)
+
 A biblioteca fornece extensões para criar `SelectList` e `MultiSelectList` do ASP.NET Core a partir de `IEnumerable<T>` e `IQueryable<T>`.
 
 ## Instalação e namespace

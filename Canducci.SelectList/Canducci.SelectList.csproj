@@ -14,7 +14,6 @@
     <RepositoryType>git</RepositoryType>
     <PackageTags>SelectList;aspnetcore;mvc;ienumerable;iqueryable;entityframeworkcore;dropdown;ajax</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageIcon>images/icon.png</PackageIcon>
     <PackageReleaseNotes>Version 1.0.0</PackageReleaseNotes>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
@@ -25,6 +24,5 @@
   </ItemGroup>
   <ItemGroup>
    <None Include="..\README.md" Pack="true" PackagePath="\" />
-   <None Include="..\images\icon.png" Pack="true" PackagePath="images\" />
   </ItemGroup>
 </Project>
