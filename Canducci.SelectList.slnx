@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Canducci.SelectList.Tests/Canducci.SelectList.Tests.csproj" />
   <Project Path="Canducci.SelectList/Canducci.SelectList.csproj" />
+  <Project Path="WebAppSelectList/WebAppSelectList.csproj" Id="3c9f48b5-333a-441d-ba8b-eb7081ba3421" />
 </Solution>
