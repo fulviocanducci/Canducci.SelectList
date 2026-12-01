@@ -11,6 +11,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Canducci.SelectList\Canducci.SelectList.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Update="database.db">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>

@@ -1,13 +1,16 @@
+using Canducci.SelectList.Extensions;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 using WebAppSelectList.Models;
 
 namespace WebAppSelectList.Controllers
 {
-    public class HomeController : Controller
+    public class HomeController(DatabaseCtx ctx) : Controller
     {
         public IActionResult Index()
         {
+            ViewBag.Sources = ctx.Sources.ToSelectList(a => a.Id, a => a.Text);
+            ViewBag.Multiples = ctx.Sources.ToMultiSelectList(a => a.Id, a => a.Text, new[] { 1, 2, 3, 4, 5, 6 });
             return View();
         }
 

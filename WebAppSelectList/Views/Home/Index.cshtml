@@ -1,8 +1,30 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
 }
-
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="">
+    <div class="mb-3">
+        <select id="sources" class="form-select form-select-sm" asp-items="ViewBag.Sources"></select>
+    </div>
+    <div class="mb-3">
+        <select id="multiples" class="form-select form-select-sm" asp-items="ViewBag.Multiples" multiple></select>
+    </div>
 </div>
+
+@section Scripts {
+    <script>
+        const configuration = {
+            language: "pt-BR",
+            theme: "bootstrap-5" ,
+            containerCssClass: "select2--small",
+            dropdownCssClass: "select2--small",
+            selectionCssClass: "select2--small",
+            dropdownParent: null, 
+            allowClear: true,
+            width: "100%",
+        };
+        $(function () {
+            $("#sources").select2(configuration);
+            $("#multiples").select2(configuration);
+        });
+    </script>
+}
